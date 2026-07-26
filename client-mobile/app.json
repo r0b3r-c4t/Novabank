@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Sistema Bancario Admin",
+    "slug": "sistema-bancario-admin",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/novabank-logo.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#141823"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sistemabancario.admin"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/novabank-logo.png",
+        "backgroundColor": "#141823"
+      },
+      "package": "com.sistemabancario.admin"
+    },
+    "web": {
+      "favicon": "./assets/novabank-logo.png"
+    },
+    "plugins": [
+      "expo-secure-store"
+    ]
+  }
+}
